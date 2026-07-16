@@ -228,10 +228,10 @@ function TrendsPage() {
           <div className="flex items-center gap-3">
             <Link to="/dashboard" className="flex items-center gap-2">
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600 text-sm font-bold text-white">
-                TC
+                CC
               </span>
               <span className="text-lg font-bold text-gray-900 dark:text-white">
-                TrendCraft
+                ContentCraft
               </span>
             </Link>
             <span className="text-sm text-gray-400 dark:text-gray-600">/</span>

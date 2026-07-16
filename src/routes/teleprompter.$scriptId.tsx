@@ -373,7 +373,7 @@ function TeleprompterPage() {
       <div className="absolute left-4 top-4">
         <Link to="/dashboard" className="flex items-center gap-2">
           <span className="flex h-7 w-7 items-center justify-center rounded-md bg-gradient-to-br from-indigo-500 to-purple-600 text-xs font-bold text-white">
-            TC
+            CC
           </span>
         </Link>
       </div>
