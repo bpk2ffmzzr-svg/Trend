@@ -28,17 +28,17 @@ function SignInPage() {
         <div className="mb-8 text-center">
           <Link to="/" className="mx-auto mb-4 flex w-fit items-center gap-2">
             <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600 text-sm font-bold text-white">
-              TC
+              CC
             </span>
             <span className="text-lg font-bold text-gray-900 dark:text-white">
-              TrendCraft
+              ContentCraft
             </span>
           </Link>
           <h1 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
             Welcome back
           </h1>
           <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-            Sign in to your TrendCraft account
+            Sign in to your ContentCraft account
           </p>
         </div>
 

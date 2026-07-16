@@ -52,7 +52,7 @@ function db(query: string): any[] {
 // ---------------------------------------------------------------------------
 // Cookie/Session helpers
 // ---------------------------------------------------------------------------
-const SESSION_COOKIE = "trendcraft_session";
+const SESSION_COOKIE = "contentcraft_session";
 
 function parseCookies(header: string | null): Record<string, string> {
   const cookies: Record<string, string> = {};

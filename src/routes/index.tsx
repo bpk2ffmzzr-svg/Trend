@@ -12,10 +12,10 @@ function Home() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
           <div className="flex items-center gap-2">
             <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600 text-sm font-bold text-white">
-              TC
+              CC
             </span>
             <span className="text-lg font-bold text-gray-900 dark:text-white">
-              TrendCraft
+              ContentCraft
             </span>
           </div>
           <div className="flex items-center gap-4">
@@ -69,7 +69,7 @@ function Home() {
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <a
-              href="mailto:hello@trendcraft.app"
+              href="mailto:hello@contentcraft.app"
               className="w-full rounded-xl bg-indigo-600 px-8 py-3.5 text-center text-base font-semibold text-white shadow-lg transition-all hover:bg-indigo-500 hover:shadow-xl sm:w-auto"
             >
               Join the waitlist
@@ -189,14 +189,14 @@ function Home() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-left">
           <div className="flex items-center gap-2">
             <span className="flex h-7 w-7 items-center justify-center rounded-md bg-gradient-to-br from-indigo-500 to-purple-600 text-xs font-bold text-white">
-              TC
+              CC
             </span>
             <span className="text-sm font-semibold text-gray-900 dark:text-white">
-              TrendCraft
+              ContentCraft
             </span>
           </div>
           <p className="text-sm text-gray-500 dark:text-gray-500">
-            &copy; {new Date().getFullYear()} TrendCraft. All rights reserved.
+            &copy; {new Date().getFullYear()} ContentCraft. All rights reserved.
           </p>
         </div>
       </footer>
